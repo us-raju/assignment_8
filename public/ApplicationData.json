@@ -1,0 +1,362 @@
+[
+  {
+    "image": "https://img.icons8.com/color/96/000000/whatsapp--v1.png",
+    "title": "WhatsApp Messenger",
+    "companyName": "Meta Platforms Inc.",
+    "id": 1,
+    "description": "WhatsApp Messenger is a free and secure messaging platform that allows users to communicate through text, calls, and video. With end-to-end encryption and cross-device sync, it provides privacy and reliability for billions of users globally. From personal chatting to business automation via WhatsApp Business API, it’s one of the world’s most used communication tools.",
+    "size": 48,
+    "reviews": 2310456,
+    "ratingAvg": 4.7,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 130000 },
+      { "name": "2 star", "count": 85000 },
+      { "name": "3 star", "count": 120000 },
+      { "name": "4 star", "count": 400000 },
+      { "name": "5 star", "count": 1650000 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/facebook-new.png",
+    "title": "Facebook",
+    "companyName": "Meta Platforms Inc.",
+    "id": 2,
+    "description": "Facebook is the world’s largest social networking platform, allowing people to connect, share updates, and discover communities. Users can post photos, join groups, create pages, and even shop using Facebook Marketplace. The app continuously evolves with features like Reels, Watch, and live streaming to keep billions of users engaged daily.",
+    "size": 85,
+    "reviews": 3145896,
+    "ratingAvg": 4.4,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 230000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 500000 },
+      { "name": "5 star", "count": 2065896 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/instagram-new.png",
+    "title": "Instagram",
+    "companyName": "Meta Platforms Inc.",
+    "id": 3,
+    "description": "Instagram is a creative social app that lets users share life moments through photos, reels, and stories. With built-in editing tools, filters, and engagement options, users can express creativity freely. Influencers, brands, and creators use Instagram to connect with millions of fans worldwide.",
+    "size": 72,
+    "reviews": 2541589,
+    "ratingAvg": 4.6,
+    "downloads": 2000000000,
+    "ratings": [
+      { "name": "1 star", "count": 120000 },
+      { "name": "2 star", "count": 95000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 400000 },
+      { "name": "5 star", "count": 1776589 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/youtube-play.png",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 4,
+    "description": "YouTube is the world’s largest video-sharing and content creation platform. From entertainment and tutorials to music and news, users can find videos on every topic. It supports live streaming, monetization for creators, and personalized recommendations through smart algorithms.",
+    "size": 98,
+    "reviews": 4021589,
+    "ratingAvg": 4.5,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 250000 },
+      { "name": "4 star", "count": 700000 },
+      { "name": "5 star", "count": 2721589 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/gmail-new.png",
+    "title": "Gmail",
+    "companyName": "Google LLC",
+    "id": 5,
+    "description": "Gmail is Google’s powerful email application offering organized inbox management, spam filtering, and multi-device syncing. Integrated with Google Workspace, it helps users maintain productivity through calendars, tasks, and Drive attachments, all within one secure platform.",
+    "size": 60,
+    "reviews": 1554214,
+    "ratingAvg": 4.6,
+    "downloads": 5000000000,
+    "ratings": [
+      { "name": "1 star", "count": 80000 },
+      { "name": "2 star", "count": 60000 },
+      { "name": "3 star", "count": 100000 },
+      { "name": "4 star", "count": 300000 },
+      { "name": "5 star", "count": 1014214 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/google-maps.png",
+    "title": "Google Maps",
+    "companyName": "Google LLC",
+    "id": 6,
+    "description": "Google Maps helps users navigate the world with precision using real-time traffic updates, route suggestions, and street-level imagery. It’s ideal for travel, business discovery, and location sharing, making it an essential app for daily commutes and exploration.",
+    "size": 95,
+    "reviews": 3245812,
+    "ratingAvg": 4.7,
+    "downloads": 10000000000,
+    "ratings": [
+      { "name": "1 star", "count": 110000 },
+      { "name": "2 star", "count": 75000 },
+      { "name": "3 star", "count": 120000 },
+      { "name": "4 star", "count": 400000 },
+      { "name": "5 star", "count": 2600812 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/twitterx--v1.png",
+    "title": "X (Twitter)",
+    "companyName": "X Corp.",
+    "id": 7,
+    "description": "X (formerly Twitter) is a global communication hub where users share real-time updates, opinions, and news. With Spaces, trending topics, and creator monetization, it provides a fast, interactive experience for individuals, influencers, and brands worldwide.",
+    "size": 62,
+    "reviews": 2785412,
+    "ratingAvg": 4.2,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 220000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 500000 },
+      { "name": "5 star", "count": 1465412 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/spotify--v1.png",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 8,
+    "description": "Spotify offers unlimited access to millions of songs, podcasts, and audiobooks. With personalized playlists, AI recommendations, and collaborative sharing, it delivers a seamless listening experience on every device. Premium users enjoy ad-free playback and offline downloads.",
+    "size": 85,
+    "reviews": 3502451,
+    "ratingAvg": 4.8,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 90000 },
+      { "name": "2 star", "count": 60000 },
+      { "name": "3 star", "count": 80000 },
+      { "name": "4 star", "count": 300000 },
+      { "name": "5 star", "count": 2962451 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/netflix.png",
+    "title": "Netflix",
+    "companyName": "Netflix Inc.",
+    "id": 9,
+    "description": "Netflix is a subscription-based streaming app offering a massive collection of movies, series, and documentaries. It supports multi-language subtitles, offline viewing, and smart suggestions, delivering personalized entertainment for users worldwide.",
+    "size": 120,
+    "reviews": 4207845,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 250000 },
+      { "name": "4 star", "count": 500000 },
+      { "name": "5 star", "count": 3107845 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/amazon.png",
+    "title": "Amazon Shopping",
+    "companyName": "Amazon Mobile LLC",
+    "id": 10,
+    "description": "Amazon Shopping allows users to browse and buy millions of products across all categories. It offers personalized deals, order tracking, and fast delivery for Prime members. The app ensures a smooth shopping experience with secure payment and easy returns.",
+    "size": 110,
+    "reviews": 3789521,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 180000 },
+      { "name": "3 star", "count": 220000 },
+      { "name": "4 star", "count": 600000 },
+      { "name": "5 star", "count": 2589521 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/tiktok.png",
+    "title": "TikTok",
+    "companyName": "ByteDance Ltd.",
+    "id": 11,
+    "description": "TikTok is a creative short-video platform where users can express themselves through music, dance, and trends. With powerful editing tools and algorithm-driven recommendations, it connects millions through viral content and challenges.",
+    "size": 95,
+    "reviews": 4012784,
+    "ratingAvg": 4.4,
+    "downloads": 3000000000,
+    "ratings": [
+      { "name": "1 star", "count": 220000 },
+      { "name": "2 star", "count": 180000 },
+      { "name": "3 star", "count": 250000 },
+      { "name": "4 star", "count": 500000 },
+      { "name": "5 star", "count": 2862784 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/telegram-app.png",
+    "title": "Telegram",
+    "companyName": "Telegram FZ-LLC",
+    "id": 12,
+    "description": "Telegram is a privacy-focused cloud-based messaging app supporting fast and encrypted chats, large file sharing, and custom bots. It’s ideal for secure communication and community building through massive group chats and channels.",
+    "size": 75,
+    "reviews": 1674521,
+    "ratingAvg": 4.8,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 40000 },
+      { "name": "3 star", "count": 60000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 1174521 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/snapchat.png",
+    "title": "Snapchat",
+    "companyName": "Snap Inc.",
+    "id": 13,
+    "description": "Snapchat is a multimedia messaging app that lets users share photos, videos, and stories that disappear after viewing. Known for fun filters, AR effects, and Snap Map, it’s popular among younger audiences for creative expression.",
+    "size": 80,
+    "reviews": 1987458,
+    "ratingAvg": 4.3,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 80000 },
+      { "name": "3 star", "count": 150000 },
+      { "name": "4 star", "count": 400000 },
+      { "name": "5 star", "count": 1237458 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/zoom.png",
+    "title": "Zoom",
+    "companyName": "Zoom Video Communications",
+    "id": 14,
+    "description": "Zoom is a high-quality video conferencing app designed for meetings, webinars, and online collaboration. It supports screen sharing, chat, and recording with enterprise-grade reliability, making it a leading choice for businesses and education.",
+    "size": 130,
+    "reviews": 1765320,
+    "ratingAvg": 4.5,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 90000 },
+      { "name": "3 star", "count": 120000 },
+      { "name": "4 star", "count": 350000 },
+      { "name": "5 star", "count": 1105320 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/uber.png",
+    "title": "Uber",
+    "companyName": "Uber Technologies Inc.",
+    "id": 15,
+    "description": "Uber provides a reliable ride-hailing service that connects riders with drivers globally. It offers real-time tracking, multiple payment options, and safety features, ensuring a seamless travel experience for commuters.",
+    "size": 90,
+    "reviews": 2894561,
+    "ratingAvg": 4.4,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 140000 },
+      { "name": "2 star", "count": 100000 },
+      { "name": "3 star", "count": 180000 },
+      { "name": "4 star", "count": 400000 },
+      { "name": "5 star", "count": 1774561 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/canva.png",
+    "title": "Canva",
+    "companyName": "Canva Pty Ltd",
+    "id": 16,
+    "description": "Canva is a powerful graphic design platform that allows anyone to create beautiful designs for social media, business cards, and presentations. It features templates, fonts, and an intuitive drag-and-drop interface suitable for both beginners and professionals.",
+    "size": 105,
+    "reviews": 1645231,
+    "ratingAvg": 4.8,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 80000 },
+      { "name": "4 star", "count": 200000 },
+      { "name": "5 star", "count": 1265231 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/capcut.png",
+    "title": "CapCut",
+    "companyName": "ByteDance Ltd.",
+    "id": 17,
+    "description": "CapCut is an all-in-one video editor offering professional-grade tools, transitions, and effects. Perfect for creating content for TikTok and YouTube, it supports multi-layer editing, keyframes, and high-resolution exports for creators of all levels.",
+    "size": 150,
+    "reviews": 3014578,
+    "ratingAvg": 4.7,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 90000 },
+      { "name": "2 star", "count": 60000 },
+      { "name": "3 star", "count": 120000 },
+      { "name": "4 star", "count": 350000 },
+      { "name": "5 star", "count": 2384578 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/pubg.png",
+    "title": "PUBG Mobile",
+    "companyName": "Tencent Games",
+    "id": 18,
+    "description": "PUBG Mobile is a popular battle royale game offering realistic graphics and intense gameplay. Players parachute onto an island, scavenge for weapons, and fight to be the last one standing. It features ranked matches, modes, and global tournaments.",
+    "size": 730,
+    "reviews": 4125412,
+    "ratingAvg": 4.6,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 210000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 250000 },
+      { "name": "4 star", "count": 500000 },
+      { "name": "5 star", "count": 3015412 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/linkedin.png",
+    "title": "LinkedIn",
+    "companyName": "Microsoft Corporation",
+    "id": 19,
+    "description": "LinkedIn is a professional networking platform designed for job seekers, recruiters, and companies. It allows users to showcase skills, connect with professionals, and grow their careers through industry insights and networking opportunities.",
+    "size": 120,
+    "reviews": 1824571,
+    "ratingAvg": 4.4,
+    "downloads": 1000000000,
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 90000 },
+      { "name": "3 star", "count": 120000 },
+      { "name": "4 star", "count": 350000 },
+      { "name": "5 star", "count": 1164571 }
+    ]
+  },
+  {
+    "image": "https://img.icons8.com/color/96/000000/microsoft-teams.png",
+    "title": "Microsoft Teams",
+    "companyName": "Microsoft Corporation",
+    "id": 20,
+    "description": "Microsoft Teams is a collaboration app that integrates chat, meetings, and file sharing in one workspace. Ideal for teams and remote work, it connects with Microsoft 365 apps, enhancing productivity through shared documents and task management.",
+    "size": 210,
+    "reviews": 1435789,
+    "ratingAvg": 4.3,
+    "downloads": 500000000,
+    "ratings": [
+      { "name": "1 star", "count": 90000 },
+      { "name": "2 star", "count": 70000 },
+      { "name": "3 star", "count": 120000 },
+      { "name": "4 star", "count": 300000 },
+      { "name": "5 star", "count": 845789 }
+    ]
+  }
+]
