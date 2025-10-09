@@ -4,6 +4,7 @@ import Home from "../Pages/Home/Home";
 import Allapps from "../Pages/Apps/Allapps";
 import InstalledApp from "../Pages/InstalledApp/InstalledApp";
 import Error from "../Pages/Error_404/Error";
+import NotFound from "../Pages/NotFound/NotFound";
 
 const router = createBrowserRouter([
   {
@@ -25,6 +26,10 @@ const router = createBrowserRouter([
         {
           path:"/Error",
           element:<Error></Error>
+        },
+        {
+          path:"/NotFound",
+          element:<NotFound></NotFound>
         }
     ]
 },
