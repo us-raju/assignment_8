@@ -5,7 +5,7 @@ import ratingImg from "/icon-ratings.png"
 const InstalledApp = () => {
   return (
     <>
-      <section>
+      <section className="mb-20">
        <div className="m-2">
          <div className="mx-2 m-auto">
           <div className="text-center mt-20 mb-10">
