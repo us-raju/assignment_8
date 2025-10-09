@@ -6,7 +6,7 @@ const InstalledApp = () => {
   return (
     <>
       <section className="mb-20">
-       <div className="m-2">
+       <div className="my_container m-2">
          <div className="mx-2 m-auto">
           <div className="text-center mt-20 mb-10">
             <h1 className="text-[#001931] text-3xl sm:text-5xl font-bold mb-4">

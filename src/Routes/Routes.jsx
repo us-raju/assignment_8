@@ -4,6 +4,7 @@ import Home from "../Pages/Home/Home";
 import Allapps from "../Pages/Apps/Allapps";
 import InstalledApp from "../Pages/InstalledApp/InstalledApp";
 import Error from "../Pages/Error_404/Error";
+import AppsDetails from "../Component/AppsDetails";
 
 const router = createBrowserRouter([
   {
@@ -22,6 +23,10 @@ const router = createBrowserRouter([
         {
           path:"/InstalledApp",
           element:<InstalledApp></InstalledApp>
+        },
+        {
+          path:"/product/:id",
+          element:<AppsDetails></AppsDetails>
         },
     ]
 },

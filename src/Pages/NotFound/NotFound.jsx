@@ -4,7 +4,7 @@ import { Link } from 'react-router';
 
 const NotFound = () => {
   return (
-    <div className="flex flex-col items-center my-16">
+    <div className="my_container flex flex-col items-center my-16">
       <img src={notFoundImg} alt="" />
       <div className="text-center mt-4">
         <h2 className="text-3xl sm:text-5xl font-semibold text-[#001931] mb-2">
