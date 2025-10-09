@@ -35,7 +35,7 @@ const Navigation = () => {
               <Link to={"/Apps"}>Apps</Link>
             </li>
             <li>
-              <Link to={"/"}>Installation</Link>
+              <Link to={"/InstalledApp"}>Installation</Link>
             </li>
           </ul>
         </div>
@@ -70,7 +70,7 @@ const Navigation = () => {
             className="mr-3 font-semibold text-black hover:bg-gradient-to-r
             hover:from-[#632EE3] hover:to-[#9F62F2]  hover:bg-clip-text hover:text-transparent group relative"
           >
-            <NavLink to={"/Installation"}>Installation</NavLink>
+            <NavLink to={"/InstalledApp"}>Installation</NavLink>
             <span className="w-full h-0.5 absolute bottom-0 left-0 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] opacity-0 group-hover:opacity-100"></span>
           </li>
         </ul>

@@ -2,6 +2,7 @@ import { createBrowserRouter } from "react-router";
 import App from "../App";
 import Home from "../Pages/Home/Home";
 import Allapps from "../Pages/Apps/Allapps";
+import InstalledApp from "../Pages/InstalledApp/InstalledApp";
 
 const router = createBrowserRouter([
   {
@@ -15,6 +16,10 @@ const router = createBrowserRouter([
         {
           path:"/Apps",
           element:<Allapps></Allapps>
+        },
+        {
+          path:"/InstalledApp",
+          element:<InstalledApp></InstalledApp>
         }
     ]
 },
