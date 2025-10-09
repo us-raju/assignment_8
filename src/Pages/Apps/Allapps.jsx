@@ -1,10 +1,30 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import useProducts from "../../hooks/useProduct";
 import downloadsImg from "/icon-downloads.png";
 import ratingImg from "/icon-ratings.png";
+import NotFound from "../NotFound/NotFound";
 
 const Allapps = () => {
   const [products] = useProducts();
+  const [loading, setLoading] = useState(true);
+  const [search, setSearch] = useState("");
+  useEffect(() => {
+    if (products.length > 0) {
+      setLoading(false);
+    }
+  });
+  const handleSearch = (e) => {
+    setSearch(e.target.value);
+    setLoading(true);
+    setTimeout(() => setLoading(false), 500);
+  };
+  const term = search.trim().toLocaleLowerCase();
+  const filterdProduct = products.filter((product) =>
+    product.title.toLocaleLowerCase().includes(term)
+  );
+  const searchedProduct = term ? filterdProduct : products;
+  const noResult = term && searchedProduct.length === 0;
+
   return (
     <>
       <section>
@@ -20,7 +40,7 @@ const Allapps = () => {
           </div>
           <div className="flex justify-between items-center mb-4">
             <div className="flex items-center sm:text-2xl font-semibold text-[#001931]">
-              <span>(20)</span>
+              <span>({searchedProduct.length})</span>
               <h3>Apps Found</h3>
             </div>
             <div className="w-52 sm:w-[279px]">
@@ -43,6 +63,8 @@ const Allapps = () => {
                 </svg>
                 <input
                   type="search"
+                  value={search}
+                  onChange={handleSearch}
                   className="grow focus:right-1 text-[16px]"
                   placeholder="Search"
                 />
@@ -51,9 +73,15 @@ const Allapps = () => {
           </div>
         </div>
         <div className="mx-2">
-          {
+          {loading ? (
+            <div className="text-center">
+              <span className="loading loading-infinity  w-28 h-28"></span>
+            </div>
+          ) : noResult ? (
+            <NotFound></NotFound>
+          ) : (
             <div className="grid gap-5 ga grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 mb-10">
-              {products.map((product) => (
+              {searchedProduct.map((product) => (
                 <div
                   key={product.id}
                   className="card bg-base-100 hover:scale-105 duration-300 ease-in-out cursor-pointer drop-shadow-[0_10px_20px_rgba(0,0,0,0.10)]  p-4"
@@ -85,7 +113,7 @@ const Allapps = () => {
                 </div>
               ))}
             </div>
-          }
+          )}
         </div>
       </section>
     </>

@@ -1,7 +1,17 @@
 import React from "react";
 import { Link, NavLink } from "react-router";
 import logo from "/logo.png";
-import gitHubLogo from "/github_logo.png"
+import gitlogo from "/githublogo.svg";
+
+const navActive = ({ isActive }) => {
+  const baseSytle = "relative group ";
+  const activeClass = isActive
+    ? `bg-gradient-to-r
+            from-[#632EE3] to-[#9F62F2]  bg-clip-text text-transparent`
+    : `text-black hover:bg-gradient-to-r
+            hover:from-[#632EE3] hover:to-[#9F62F2]  hover:bg-clip-text hover:text-transparent`;
+  return `${baseSytle} ${activeClass}`;
+};
 const Navigation = () => {
   return (
     <div className="navbar bg-base-100 shadow-sm">
@@ -28,14 +38,26 @@ const Navigation = () => {
             tabIndex={0}
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
           >
-            <li>
-              <Link to={"/"}>Home</Link>
+            <li className="mr-3 font-semibold">
+              <NavLink className={navActive} to={"/"}>
+                Home
+                <span className="w-full h-0.5 absolute bottom-0 left-0 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] opacity-0 group-hover:opacity-100"></span>
+              </NavLink>
             </li>
-            <li>
-              <Link to={"/Apps"}>Apps</Link>
+            <li className="mr-3 font-semibold text-black  group relative">
+              <NavLink className={navActive} to={"/Apps"}>
+                Apps
+              </NavLink>
+              <span className="w-full h-0.5 absolute bottom-0 left-0 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] opacity-0 group-hover:opacity-100"></span>
             </li>
-            <li>
-              <Link to={"/InstalledApp"}>Installation</Link>
+            <li
+              className="mr-3 font-semibold text-black hover:bg-gradient-to-r
+            hover:from-[#632EE3] hover:to-[#9F62F2]  hover:bg-clip-text hover:text-transparent group relative"
+            >
+              <NavLink className={navActive} to={"/InstalledApp"}>
+                Installation
+              </NavLink>
+              <span className="w-full h-0.5 absolute bottom-0 left-0 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] opacity-0 group-hover:opacity-100"></span>
             </li>
           </ul>
         </div>
@@ -52,33 +74,37 @@ const Navigation = () => {
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu-horizontal px-1">
-          <li
-            className="mr-3 font-semibold text-black hover:bg-gradient-to-r
-            hover:from-[#632EE3] hover:to-[#9F62F2]  hover:bg-clip-text hover:text-transparent group relative"
-          >
-            <NavLink to={"/"}>Home</NavLink>
+          <li className="mr-3 font-semibold">
+            <NavLink className={navActive} to={"/"}>
+              Home
+              <span className="w-full h-0.5 absolute bottom-0 left-0 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] opacity-0 group-hover:opacity-100"></span>
+            </NavLink>
+          </li>
+          <li className="mr-3 font-semibold text-black  group relative">
+            <NavLink className={navActive} to={"/Apps"}>
+              Apps
+            </NavLink>
             <span className="w-full h-0.5 absolute bottom-0 left-0 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] opacity-0 group-hover:opacity-100"></span>
           </li>
           <li
             className="mr-3 font-semibold text-black hover:bg-gradient-to-r
             hover:from-[#632EE3] hover:to-[#9F62F2]  hover:bg-clip-text hover:text-transparent group relative"
           >
-            <NavLink to={"/Apps"}>Apps</NavLink>
-            <span className="w-full h-0.5 absolute bottom-0 left-0 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] opacity-0 group-hover:opacity-100"></span>
-          </li>
-          <li
-            className="mr-3 font-semibold text-black hover:bg-gradient-to-r
-            hover:from-[#632EE3] hover:to-[#9F62F2]  hover:bg-clip-text hover:text-transparent group relative"
-          >
-            <NavLink to={"/InstalledApp"}>Installation</NavLink>
+            <NavLink className={navActive} to={"/InstalledApp"}>
+              Installation
+            </NavLink>
             <span className="w-full h-0.5 absolute bottom-0 left-0 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] opacity-0 group-hover:opacity-100"></span>
           </li>
         </ul>
       </div>
       <div className="navbar-end">
-        <a href="https://github.com/us-raju" target="_blank" className="btn font-semibold bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white">
-        <img className="w-[20px] h-[20px]" src={gitHubLogo} alt="" />
-        Contribute
+        <a
+          href="https://github.com/us-raju"
+          target="_blank"
+          className="btn font-semibold bg-gradient-to-r from-[#632EE3] to-[#9F62F2] text-white"
+        >
+          <img className="w-[20px] h-[20px]" src={gitlogo} alt="" />
+          Contribute
         </a>
       </div>
     </div>

@@ -1,8 +1,9 @@
 import React from "react";
-import useProducts from "../../hooks/useProduct";
+
 import downloadsImg from "/icon-downloads.png";
 import ratingImg from "/icon-ratings.png";
 import { Link } from "react-router";
+import useProducts from "../hooks/useProduct";
 
 const TrandingApps = () => {
   const [products] = useProducts();
@@ -51,7 +52,7 @@ const TrandingApps = () => {
         </div>
         <div className="text-center">
           <button className="btn px-10 text-white bg-gradient-to-r from-[#632EE3] to-[#9F62F2]">
-            <Link to={"/"}>Show All</Link>
+            <Link to={"/apps"}>Show All</Link>
           </button>
         </div>
       </section>

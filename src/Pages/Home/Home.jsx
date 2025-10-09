@@ -1,7 +1,8 @@
 import React from "react";
 import Banner from "../../Component/Banner";
 import States from "../../Component/States";
-import TrandingApps from "./TrandingApps";
+import TrandingApps from "../../Component/TrandingApps";
+
 
 
 const Home = () => {
