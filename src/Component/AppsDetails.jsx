@@ -5,6 +5,7 @@ import downloadImg from "/icon-downloads.png";
 import ratingImg from "/icon-ratings.png";
 import reviewImg from "/icon-review.png";
 import RatingsChart from "../charts/RatingsChart";
+ import { ToastContainer, toast } from 'react-toastify';
 
 const AppsDetails = () => {
   const { id } = useParams();
@@ -34,6 +35,7 @@ const AppsDetails = () => {
       const updateData = [...existingData, product];
       localStorage.setItem("install", JSON.stringify(updateData));
       setIsInstalled(true);
+      toast(`${product.title} install successfully!`)  
     } catch {
       localStorage.setItem("install", JSON.stringify([product]));
       setIsInstalled(true);
@@ -134,6 +136,7 @@ const AppsDetails = () => {
             </div>
           </div>
           <RatingsChart product={product}></RatingsChart>
+          <ToastContainer></ToastContainer>
         </section>
       }
     </>

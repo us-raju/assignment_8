@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import downloadImg from "/icon-downloads.png";
 import ratingImg from "/icon-ratings.png";
+import { toast,ToastContainer } from "react-toastify";
 const InstalledApp = () => {
   const [installed, setInstalled] = useState([]);
   const [sortOrder, setSortOrder] = useState("none");
@@ -22,9 +23,11 @@ const InstalledApp = () => {
 
   const handleUninstall = (id)=>{
      const existingData = JSON.parse(localStorage.getItem("install"));
+     const product = existingData.find((p=>p.id === id));
      let updateData = existingData.filter(p=>p.id !== id)
      setInstalled(updateData)
      localStorage.setItem("install", JSON.stringify(updateData))
+     toast(`${product.title} Uninstall successfully!`)
   }
   return (
     <>
@@ -106,6 +109,7 @@ const InstalledApp = () => {
             </div>
           ))}
         </div>
+        <ToastContainer></ToastContainer>
       </section>
     </>
   );
