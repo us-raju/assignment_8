@@ -1,16 +1,27 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Currently, two official plugins are available:
+APP NAME:AppVerse
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Description:
+AppVerse is a smart, modern, and fully web-based app store where users can easily browse, install, and manage various web apps.
+AppVerse is not just an app listing site — it is a dynamic ecosystem where each app’s detailed information, company info, and installation state (install/uninstall) is beautifully managed.
+After installing or uninstalling an app, real-time updates occur immediately, and users receive interactive toast notifications, making the entire experience more professional and user-friendly.
 
-## React Compiler
+Technology Stack:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+HTML
+CSS
+JavaScript
 
-## Expanding the ESLint configuration
+Framework:
+Tailwind CSS
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Libraries:
+React
+React Router
+Recharts
+React Toastify
+DaisyUI
+
+Build Tool:
+Vite
