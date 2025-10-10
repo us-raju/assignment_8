@@ -5,7 +5,7 @@ const RatingsChart = ({ product }) => {
   const ratings = product.ratings;
   return (
     <div className="my_container">
-      <div className=" p-10 border-b-2 border-[#C3C4C5] mb-10">
+      <div className="mx-5 md:mx-0 md:ml-10 pb-10 mt-10 border-b-2 border-[#C3C4C5] mb-10">
         <h3 className="text-2xl font-semibold text-[#001931] mb-6">Ratings</h3>
         <div className="w-full h-[256px]">
           <ResponsiveContainer width="100%" height="100%">
@@ -17,7 +17,7 @@ const RatingsChart = ({ product }) => {
           </ResponsiveContainer>
         </div>
       </div>
-      <div>
+      <div className="mx-5 md:mx-0 md:ml-10">
         <h3 className="text-2xl font-semibold text-[#001931] mb-6">
           Description
         </h3>

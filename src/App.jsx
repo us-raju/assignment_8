@@ -6,7 +6,7 @@ import Footer from "./Component/Footer";
 function App() {
   return (
     <>
-      <div className="flex flex-col min-h-screen">
+      <div className="flex flex-col">
         <Navigation></Navigation>
         <Outlet></Outlet>
         <Footer></Footer>

@@ -14,7 +14,7 @@ const Banner = () => {
             </span>{" "}
             Apps
           </h1>
-          <p className="text-[16px] sm:text-[20px] text-[#627382] w-[380px] sm:w-[900px] mt-4 m-auto">
+          <p className="text-[16px] sm:text-[20px] text-[#627382] w-[350px] sm:w-[500px] mt-4 m-auto">
             At AppVerse, we craft innovative apps designed to make everyday life
             simpler, smarter, and more exciting.Our goal is to turn your ideas
             into digital experiences that truly make an impact.

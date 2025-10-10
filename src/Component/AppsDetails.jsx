@@ -21,48 +21,48 @@ const AppsDetails = () => {
   return (
     <>
       {
-        <section className=" mt-20 mb-20">
-          <div className="my_container flex border-b-2 border-[#C3C4C5] mb-10 pb-10">
-            <div className="w-[350px] h-[350px] bg-white flex flex-col justify-center mr-10 drop-shadow-[0_10px_20px_-12px_rgba(0,0,0,0.10)]">
-              <img src={product.image} alt="" />
+        <section className="mt-10 md:mt-20 mb-20">
+          <div className="my_container flex flex-col md:flex-row mb-10">
+            <div className="md:ml-10  mx-5 md:mx-0 bg-white flex flex-row md:flex-col justify-center md:mr-10 drop-shadow-[0_10px_20px_-12px_rgba(0,0,0,0.10)]">
+              <img className="w-48 h-48 md:w-[350px] md:h-[350px]" src={product.image} alt="" />
             </div>
-            <div className="w-full">
+            <div className="mt-2 md:mt-0 mx-5 md:mx-0">
               <div className="border-b-2 border-[#C3C4C5] pb-[30px]">
-                <h3 className="text-[32px] text-[#001931] font-bold">
+                <h3 className="text-[26px] md:text-[32px] text-[#001931] font-bold">
                   {product.title}
                 </h3>
-                <div className="text-[20px]">
+                <div className="text-[16px] md:text-[20px]">
                   <p className="inline-block text-[#627382]"> Developed by</p>{" "}
                   <span className="bg-gradient-to-r from-[#632EE3] to-[#9F62F2]  bg-clip-text text-transparent">
                     {product.companyName}
                   </span>
                 </div>
               </div>
-              <div className="flex items-center mt-[30px]">
+              <div className="flex items-center mt-[30px] border-b-2 border-[#C3C4C5] pb-10">
                 <div>
-                  <img className="w-[40px] h-[40px]" src={downloadImg} alt="" />
-                  <p className="text-[#001931] my-2">Downloads</p>
-                  <span className="text-[40px] text-[#001931] font-extrabold">
+                  <img className="w-[25px] md:w-[40px] h-[25px] md:h-[40px]" src={downloadImg} alt="" />
+                  <p className="text-[#001931] my-2 text-[14px] md:text-[16px]">Downloads</p>
+                  <span className="text-[26px] md:text-[40px] text-[#001931] font-extrabold">
                     {product.downloads}
                   </span>
                 </div>
-                <div className="mx-10">
-                  <img className="w-[40px] h-[40px]" src={ratingImg} alt="" />
-                  <p className="text-[#001931] my-2">Average Ratings</p>
-                  <span className="text-[40px] text-[#001931] font-extrabold">
+                <div className="mx-5 md:mx-10">
+                  <img className="w-[25px] md:w-[40px] h-[25px] md:h-[40px]" src={ratingImg} alt="" />
+                  <p className="text-[#001931] my-2 text-[14px] md:text-[16px]">Average Ratings</p>
+                  <span className="text-[26px] md:text-[40px] text-[#001931] font-extrabold">
                     {product.ratingAvg}
                   </span>
                 </div>
                 <div>
-                  <img className="w-[40px] h-[40px]" src={reviewImg} alt="" />
-                  <p className="text-[#001931] my-2">Total Reviews</p>
-                  <span className="text-[40px] text-[#001931] font-extrabold">
+                  <img className="w-[25px] md:w-[40px] h-[25px] md:h-[40px]" src={reviewImg} alt="" />
+                  <p className="text-[#001931] my-2 text-[14px] md:text-[16px]">Total Reviews</p>
+                  <span className="text-[26px] md:text-[40px] text-[#001931] font-extrabold">
                     {product.reviews}
                   </span>
                 </div>
               </div>
               <div>
-                <button className="btn mt-[30px] bg-[#00D390] text-[20px] text-white font-semibold py-[25px]">
+                <button className="btn mt-[20px] md:mt-[30px] bg-[#00D390] text-[16px] md:text-[20px] text-white font-semibold py-[25px]">
                   Install Now
                   <span>
                     ({product.size}

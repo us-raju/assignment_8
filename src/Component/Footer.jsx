@@ -7,7 +7,7 @@ const Footer = () => {
     <footer className="footer footer-horizontal footer-center bg-primary text-primary-content p-10">
       <div className="my_container">
         <aside>
-          <div className="mb-[10px]">
+          <div className="mb-[10px] w-[50px] h-[50px] mx-auto">
             <Link to="/">
               <img width="50px" height="50px" src={logo} alt="" />
             </Link>
