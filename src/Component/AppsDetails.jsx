@@ -10,6 +10,22 @@ const AppsDetails = () => {
   const { id } = useParams();
   const [products] = useProducts();
   const product = products.find((p) => p.id === Number(id));
+
+  const handelInstalled = () => {
+    try {
+      const store = localStorage.getItem("install");
+      let existingData = [];
+      if (store) {
+        const parshed = JSON.parse(store);
+        existingData = Array.isArray(parshed) ? parshed : [];
+      }
+
+      const updateData = [...existingData, product];
+      localStorage.setItem("install", JSON.stringify(updateData));
+    } catch {
+      localStorage.setItem("install", JSON.stringify([product]));
+    }
+  };
   if (!product) {
     return (
       <div className="text-center">
@@ -24,7 +40,11 @@ const AppsDetails = () => {
         <section className="mt-10 md:mt-20 mb-20">
           <div className="my_container flex flex-col md:flex-row mb-10">
             <div className="md:ml-10  mx-5 md:mx-0 bg-white flex flex-row md:flex-col justify-center md:mr-10 drop-shadow-[0_10px_20px_-12px_rgba(0,0,0,0.10)]">
-              <img className="w-48 h-48 md:w-[350px] md:h-[350px]" src={product.image} alt="" />
+              <img
+                className="w-48 h-48 md:w-[350px] md:h-[350px]"
+                src={product.image}
+                alt=""
+              />
             </div>
             <div className="mt-2 md:mt-0 mx-5 md:mx-0">
               <div className="border-b-2 border-[#C3C4C5] pb-[30px]">
@@ -40,29 +60,50 @@ const AppsDetails = () => {
               </div>
               <div className="flex items-center mt-[30px] border-b-2 border-[#C3C4C5] pb-10">
                 <div>
-                  <img className="w-[25px] md:w-[40px] h-[25px] md:h-[40px]" src={downloadImg} alt="" />
-                  <p className="text-[#001931] my-2 text-[14px] md:text-[16px]">Downloads</p>
+                  <img
+                    className="w-[25px] md:w-[40px] h-[25px] md:h-[40px]"
+                    src={downloadImg}
+                    alt=""
+                  />
+                  <p className="text-[#001931] my-2 text-[14px] md:text-[16px]">
+                    Downloads
+                  </p>
                   <span className="text-[26px] md:text-[40px] text-[#001931] font-extrabold">
                     {product.downloads}
                   </span>
                 </div>
                 <div className="mx-5 md:mx-10">
-                  <img className="w-[25px] md:w-[40px] h-[25px] md:h-[40px]" src={ratingImg} alt="" />
-                  <p className="text-[#001931] my-2 text-[14px] md:text-[16px]">Average Ratings</p>
+                  <img
+                    className="w-[25px] md:w-[40px] h-[25px] md:h-[40px]"
+                    src={ratingImg}
+                    alt=""
+                  />
+                  <p className="text-[#001931] my-2 text-[14px] md:text-[16px]">
+                    Average Ratings
+                  </p>
                   <span className="text-[26px] md:text-[40px] text-[#001931] font-extrabold">
                     {product.ratingAvg}
                   </span>
                 </div>
                 <div>
-                  <img className="w-[25px] md:w-[40px] h-[25px] md:h-[40px]" src={reviewImg} alt="" />
-                  <p className="text-[#001931] my-2 text-[14px] md:text-[16px]">Total Reviews</p>
+                  <img
+                    className="w-[25px] md:w-[40px] h-[25px] md:h-[40px]"
+                    src={reviewImg}
+                    alt=""
+                  />
+                  <p className="text-[#001931] my-2 text-[14px] md:text-[16px]">
+                    Total Reviews
+                  </p>
                   <span className="text-[26px] md:text-[40px] text-[#001931] font-extrabold">
                     {product.reviews}
                   </span>
                 </div>
               </div>
               <div>
-                <button className="btn mt-[20px] md:mt-[30px] bg-[#00D390] text-[16px] md:text-[20px] text-white font-semibold py-[25px]">
+                <button
+                  onClick={handelInstalled}
+                  className="btn mt-[20px] md:mt-[30px] bg-[#00D390] text-[16px] md:text-[20px] text-white font-semibold py-[25px]"
+                >
                   Install Now
                   <span>
                     ({product.size}

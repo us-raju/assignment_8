@@ -6,7 +6,6 @@ const ProductCard = ({ product }) => {
   return (
     <Link to={`/product/${product.id}`}>
       <div
-        key={product.id}
         className="card bg-base-100 hover:scale-105 duration-300 ease-in-out cursor-pointer drop-shadow-[0_10px_20px_rgba(0,0,0,0.10)]  p-4"
       >
         <figure className="bg-[#D9D9D9] w-full h-[316px] md:h-[200px]">
