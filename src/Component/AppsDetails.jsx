@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
 import useProducts from "../hooks/useProduct";
 import { useParams } from "react-router";
 import downloadImg from "/icon-downloads.png";
@@ -9,7 +9,18 @@ import RatingsChart from "../charts/RatingsChart";
 const AppsDetails = () => {
   const { id } = useParams();
   const [products] = useProducts();
+  const [isInstalled, setIsInstalled] = useState(false);
   const product = products.find((p) => p.id === Number(id));
+
+  useEffect(() => {
+    if (!product) return;
+    const store = localStorage.getItem("install");
+    if (store) {
+      const parshed = JSON.parse(store);
+      const found = parshed.some((p) => p.id === product.id);
+      setIsInstalled(found);
+    }
+  }, [product]);
 
   const handelInstalled = () => {
     try {
@@ -22,8 +33,10 @@ const AppsDetails = () => {
 
       const updateData = [...existingData, product];
       localStorage.setItem("install", JSON.stringify(updateData));
+      setIsInstalled(true);
     } catch {
       localStorage.setItem("install", JSON.stringify([product]));
+      setIsInstalled(true);
     }
   };
   if (!product) {
@@ -102,14 +115,20 @@ const AppsDetails = () => {
               <div>
                 <button
                   onClick={handelInstalled}
+                  disabled={isInstalled}
                   className="btn mt-[20px] md:mt-[30px] bg-[#00D390] text-[16px] md:text-[20px] text-white font-semibold py-[25px]"
                 >
-                  Install Now
-                  <span>
-                    ({product.size}
-                    MB
-                  </span>
-                  )
+                  {isInstalled ? (
+                    "Installed"
+                  ) : (
+                    <>
+                      Install Now
+                      <span>
+                        ({product.size}
+                        MB)
+                      </span>
+                    </>
+                  )}
                 </button>
               </div>
             </div>

@@ -12,11 +12,11 @@ const Allapps = () => {
     if (products.length > 0) {
       setLoading(false);
     }
-  });
+  },[products]);
   const handleSearch = (e) => {
     setSearch(e.target.value);
     setLoading(true);
-    setTimeout(() => setLoading(false), 500);
+    setTimeout(() => setLoading(false), 100);
   };
   const term = search.trim().toLocaleLowerCase();
   const filterdProduct = products.filter((product) =>
