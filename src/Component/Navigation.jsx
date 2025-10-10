@@ -1,5 +1,5 @@
 import React from "react";
-import { Link, NavLink } from "react-router";
+import { Link, NavLink, useLocation } from "react-router";
 import logo from "/logo.png";
 import gitlogo from "/githublogo.svg";
 
@@ -13,6 +13,7 @@ const navActive = ({ isActive }) => {
   return `${baseSytle} ${activeClass}`;
 };
 const Navigation = () => {
+  const location = useLocation();
   return (
     <div className="my_container navbar bg-base-100 shadow-sm">
       <div className="navbar-start">
@@ -74,17 +75,31 @@ const Navigation = () => {
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu-horizontal px-1">
-          <li className="mr-3 font-semibold">
+          <li className="mr-3 font-semibold relative">
             <NavLink className={navActive} to={"/"}>
               Home
-              <span className="w-full h-0.5 absolute bottom-0 left-0 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] opacity-0 group-hover:opacity-100"></span>
             </NavLink>
+            <span
+              className={`absolute left-0 bottom-0 w-full h-[2px] bg-gradient-to-r from-[#632EE3] to-[#9F62F2] transition-all duration-300
+        ${
+          location.pathname === "/"
+            ? "opacity-100"
+            : "opacity-0 group-hover:opacity-100"
+        }`}
+            ></span>
           </li>
           <li className="mr-3 font-semibold text-black  group relative">
             <NavLink className={navActive} to={"/Apps"}>
               Apps
             </NavLink>
-            <span className="w-full h-0.5 absolute bottom-0 left-0 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] opacity-0 group-hover:opacity-100"></span>
+               <span
+              className={`absolute left-0 bottom-0 w-full h-[2px] bg-gradient-to-r from-[#632EE3] to-[#9F62F2] transition-all duration-300
+        ${
+          location.pathname === "/Apps"
+            ? "opacity-100"
+            : "opacity-0 group-hover:opacity-100"
+        }`}
+            ></span>
           </li>
           <li
             className="mr-3 font-semibold text-black hover:bg-gradient-to-r
@@ -93,7 +108,14 @@ const Navigation = () => {
             <NavLink className={navActive} to={"/InstalledApp"}>
               Installation
             </NavLink>
-            <span className="w-full h-0.5 absolute bottom-0 left-0 bg-gradient-to-r from-[#632EE3] to-[#9F62F2] opacity-0 group-hover:opacity-100"></span>
+               <span
+              className={`absolute left-0 bottom-0 w-full h-[2px] bg-gradient-to-r from-[#632EE3] to-[#9F62F2] transition-all duration-300
+        ${
+          location.pathname === "/InstalledApp"
+            ? "opacity-100"
+            : "opacity-0 group-hover:opacity-100"
+        }`}
+            ></span>
           </li>
         </ul>
       </div>
